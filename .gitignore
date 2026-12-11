@@ -1,0 +1,42 @@
+node_modules
+node_modules/
+.next/
+out/
+.polly-cache/
+logs/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+infrastructure/.terraform/
+infrastructure/.terraform.lock.hcl
+infrastructure/terraform.tfstate*
+infrastructure/build.zip
+
+# ---- Play content (private) ----
+# The public repo is the app shell. Your play lives in content/ and never gets committed.
+content/
+# Files copied from the active content folder by scripts/use-content.mjs
+src/data/guionData.ts
+src/data/guionTtsManifest.ts
+src/data/songs.ts
+src/data/playConfig.ts
+public/audio/
+public/tts/
+public/icons/
+public/manifest.webmanifest
+public/favicon.svg
+public/apple-touch-icon.png
+public/*.epub
+public/sw.js
+
+# ---- Secrets and real infra values ----
+.env
+.env.*
+!.env.example
+*.tfvars
+!infrastructure/example.tfvars
+
+infrastructure/terraform.tfstate*
+infrastructure/.terraform*
+*.epub
+!scripts/fixtures/*

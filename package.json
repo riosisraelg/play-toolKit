@@ -1,0 +1,32 @@
+{
+  "name": "play-toolkit",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "content": "node scripts/use-content.mjs",
+    "predev": "node scripts/use-content.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/use-content.mjs",
+    "build": "next build && node scripts/generate-sw.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "node scripts/use-content.mjs && tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "import-script": "node scripts/import-script.mjs",
+    "export-epub": "node scripts/export-epub.mjs"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "mammoth": "^1.13.1",
+    "typescript": "^5.7.2",
+    "unpdf": "^1.9.1"
+  },
+  "description": "App shell for stage plays: synced script, karaoke songs, prompter mode, offline PWA. Bring your own content."
+}
